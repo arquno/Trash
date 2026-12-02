@@ -1,0 +1,1 @@
+print("The area of the triangle is : " , area)
