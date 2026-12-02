@@ -352,11 +352,24 @@
 
 # print("Reversed string:", s)
 
-class Student:
+# class Student:
 
-  def study(self):
-    print("Stundent is study")
+#   def study(self):
+#     print("Stundent is study")
 
-obj = Student()
+# obj = Student()
 
-obj.study()
+# obj.study()
+
+age = int(input("Enter the age : "))
+if age >= 80:
+  print("SSenior")
+
+elif age >= 60 and age < 80 :
+  print("Senior")
+elif age >=24 and age < 60 :
+  print("younge")
+elif age>= 16 and age < 24:
+  print("Teen")
+else :
+  print("Baby")
